@@ -1,0 +1,177 @@
+<!---
+    img
+    <article class="project">
+        <img class="media" src="#" alt="">
+      <div>
+        <h2><a>Lorem Ipsum</a></h2>
+        <p class="author">Odobenus</p>
+        <p><span class="journal">Published at (Year)</span></p>
+        <p class="desc">Lorem ipsum</p>
+        <p><a href="#" target="_blank" rel="noopener noreferrer">Paper</a> | <a href="#"></a></p>
+      </div>
+    </article>  
+
+    video
+    <article class="project">
+      <a class="media" href="#">
+        <video src="src/projects/" poster="src/projects/"
+              autoplay muted loop playsinline preload="metadata"></video>
+        <span class="media-cta">go to demo</span>
+      <div>
+        <h2><a>Lorem Ipsum</a></h2>
+        <p class="author">Odobenus</p>
+        <p><span class="journal">Published at (Year)</span></p>
+        <p class="desc">Lorem ipsum</p>
+        <p><a href="#" target="_blank" rel="noopener noreferrer">Paper</a> | <a href="#"></a></p>
+      </div>
+    </article> 
+
+-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>rosmaru-dev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="chins_landing.css">
+
+</head>
+<body>
+  <!-- Featured project: swap in your image or GIF -->
+  <div class="featured">
+    <div class="featured-media">
+      <video autoplay muted preload="auto" loop playsinline>
+        <source type="video/mp4" src="./src/landing_autoplay_tile0.mp4">
+      </video>
+
+      <div class="featured-brand">
+        <div class="logo-container">
+          <img class="logo-original" src="./src/anjing_laut.svg" alt="Rosmaru">
+          <img class="logo-negative" src="./src/anjing_laut_negative.svg" alt="">
+        </div>
+
+        <div class="title">
+          <span id="titleheading">rosmaru-dev</span><br>Projects and Publications
+        </div>
+      </div>
+    </div>
+
+  <a class="featured-link">
+    <h1>
+      <span>Machine Learning</span> •
+      <span>Data Science</span> •
+      <span>Computer Vision</span>
+    </h1>
+  </a>
+  </div>
+
+  <main>
+    <p class="intro">A small corner for archiving some of the projects and research I've built, explored, and occasionally spent far too long trying to get working. 
+      Contains a mix of published work, things built for curiosity, and interactive web demos to play with.</p>
+
+    <div class="icons">
+      <a href="https://scholar.google.com/citations?user=yyHZ2rYAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">
+        <img src="./src/scholar.svg" alt="">
+      </a>
+      <a href="mailto:rosmaru-dev@protonmail.com" aria-label="Email" title="Email">
+        <svg viewBox="0 0 22 22" aria-hidden="true"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z"/></svg>
+      </a>
+    </div>
+
+    <article class="project" style="--crop-zoom: 1.06">
+      <a class="media" href="https://rosmaru.github.io/">
+        <video src="src/projects/04_snake/demo.mp4" poster="src/projects/04_snake/demo-frame.png"
+              autoplay muted loop playsinline preload="metadata"></video>
+        <span class="media-cta">go to demo</span>
+      <div>
+        <h2><a>Snake with PPO Visualisation</a></h2>
+        <p><span class="journal">(2026)</span></p>
+        <p class="desc">A playable 25x25 Snake game, paired with a Proximal Policy Optimisation (PPO) reinforcement-learning agent that you can watch decide in real time. 
+          Built entirely from scratch, the agent uses an actor/critic pair trained in Node.js. 
+          Decisions are showed live as layered graphs. The agent has no perception of its body from the inputs. The trade-off is a tiny, fast model whose inputs stay readable in the visualisation.</p>
+        <p><a href="https://rosmaru.github.io/PPOverly-hungry-snake" target="_blank" rel="noopener noreferrer">Demo</a> | <a href="https://github.com/rosmaru/PPOverly-hungry-snake">Github</a></p>
+      </div>
+    </article>   
+
+    <article class="project">
+        <img class="media" src="src/projects/03_paddy-disease/demo.png" alt="">
+      <div>
+        <h2><a>Paddy Disease Detection through Vision Transformers</a></h2>
+        <p class="author">Wallace F L Chin, Wida S Suhaili</p>
+        <p><span class="journal">Published at IOP Conference Series: Earth and Environmental Science (2024)</span></p>
+        <p class="desc">Most paddy disease classification models are trained and tested on data from similar distributions, which may not reflect real-world conditions. 
+          We instead evaluated CNNs and ViTs trained on publicly available datasets against independently collected images. Results 
+          highlight the challenge of cross-dataset generalisation.
+            Done in collaboration with Department of Agriculture and Agrifood, and
+            Plant Pathology Unit, Brunei.</p>
+        <p><a href="http://doi.org/10.1088/1755-1315/1426/1/012003" target="_blank" rel="noopener noreferrer">Paper</a></p>
+      </div>
+    </article>  
+
+    <article class="project">
+        <img class="media" src="src/projects/02_rain-gauge/demo.png" alt="">
+      <div>
+        <h2><a>Rain Gauge Network Optimization</a></h2>
+        <p class="author">Wallace F L Chin, Wida S Suhaili</p>
+        <p><span class="journal">Published at 6th International Conference on Applied Computational Intelligence in Information Systems (2023) (Best Paper Award)</span></p>
+        <p class="desc">Given a set of rain gauges, how should we spread them out to maximize data variability? Where should new nodes be added? We explored ordinary kriging and MAE as a means to solve this. Implemented in QGIS and Python. Done in collaboration with Public Works Department (JKR), Brunei.</p>
+        <p><a href="https://doi.org/10.1109/ACIIS59385.2023.10367359" target="_blank" rel="noopener noreferrer">Paper</a></p>
+      </div>
+    </article>  
+
+    <article class="project">
+      <a class="media" href="https://rosmaru.github.io/josephus-solver/">
+        <video src="src/projects/01_josephus/demo.mp4" poster="src/projects/01_josephus/demo-frame.png"
+              autoplay muted loop playsinline preload="metadata"></video>
+        <span class="media-cta">go to demo</span>
+      </a>
+      <div>
+        <h2><a>Josephus Solver</a></h2>
+        <p><span class="journal">(2021/2026)</span></p>
+        <p class="desc">Solver and visualizer for the <a href="https://en.wikipedia.org/wiki/Josephus_problem" target="_blank" rel="noopener noreferrer" style="color: #ffffffbf;">Josephus problem</a>, with additional options to vary the interval and number of survivors. Also something to rewet my feet on web dev after all these years.</p>
+        <p><a href="https://rosmaru.github.io/josephus-solver/">Demo</a> | <a href="https://github.com/rosmaru/josephus-solver">Github</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <a class="footer-link footer-left" href="https://github.com/rosmaru" aria-label="rosmaru on GitHub">
+      <svg viewBox="0 0 16 16" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/>
+      </svg>
+      <small>rosmaru</small>
+    </a>
+
+    <div class="footer-brand">
+      <!-- walrus -->
+      <a class="logo" href="#" aria-label="Home">
+        <img src="src/anjing_laut.svg" alt="best friend of the waters" />
+      </a>
+      <small class="credit">rosmaru | made by WFL Chin</small>
+    </div>
+
+    <a class="footer-link footer-right" href="mailto:rosmaru-dev@protonmail.com" aria-label="Email rosmaru">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+        <defs>
+          <mask id="mail-lip" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+            <rect width="24" height="24" fill="#fff"/>
+            <path d="M2 7 L12 13.5 L22 7" fill="none" stroke="#000" stroke-width="1.6"
+                  stroke-linejoin="round"/>
+          </mask>
+        </defs>
+        <rect x="2" y="5" width="20" height="14" rx="2" mask="url(#mail-lip)"/>
+      </svg>
+        <rect x="2" y="5" width="20" height="14" rx="2"/>
+        <path d="m3 7 9 6 9-6"/>
+      </svg>
+      <small>rosmaru-dev</small>
+    </a>
+  </footer>
+</body>
+</html>

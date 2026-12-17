@@ -1,0 +1,432 @@
+/* ==========================================================================
+   Base
+   ========================================================================== */
+
+/*greyish purple*/ 
+:root {
+  --primary-color:  #52527A;
+  --secondary-color: #3D3D5C;
+  --tertiary-color: #666699;
+}
+
+html {
+  color: #fff;
+  background: var(--secondary-color);
+  scroll-behavior: smooth;
+  font-family: 'Atkinson Hyperlegible', Arial, sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.3;
+  letter-spacing: -0.03rem;
+}
+
+body {
+  margin: 0;
+  font: 1rem/1.6;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 20px 56px;
+}
+
+a {
+  color: #e2dace;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid #e1d828;
+  outline-offset: 3px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+svg {
+  width: 26px;
+  height: 26px;
+  fill: currentColor;
+}
+
+/* ==========================================================================
+   Featured project
+   ========================================================================== */
+
+
+
+.featured {
+  position: relative;
+  display: block;
+}
+
+.featured-brand {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75em;
+}
+
+.featured-media {
+  position: relative;
+}
+
+.featured video {
+  position: relative;
+  display: block;
+  object-fit: cover;
+  opacity: 0.5;
+  width: 100%;
+  height: auto;
+}
+
+.logo-container {
+  position: relative;
+  display: inline-block;
+  width: 160px;
+  aspect-ratio: 360 / 404;
+}
+
+.logo-container img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.logo-original {
+  z-index: 1;
+}
+
+.logo-negative {
+  z-index: 2;
+  pointer-events: none;
+}
+
+.title {
+  display: inline-block;
+  background: white;
+  color: black;
+  mix-blend-mode: lighten;
+  box-shadow: inset 0 0 0 1px white;
+  padding: 0.3em 1em;
+  text-align: center;
+  margin: 0;
+  font-size: 1.65em;
+  font-family: Tahoma, serif;
+  font-weight: 600;
+}
+
+#titleheading {
+  font-size: 3em;
+  line-height: 0.8;
+  padding-top: 1em;
+  font-weight: 500;	/*Very light bold*/
+}
+
+.featured h1 {
+  margin-top: 30px;
+  padding: 0 20px;
+  font: 600 1.8rem/1.3 Tahoma, sans-serif;
+  text-align: center;
+}
+
+.featured-link {
+  color: #e2dace;
+  text-decoration: none;
+}
+
+.featured-link:hover {
+  text-decoration: none;
+}
+
+.featured-link h1 span {
+  transition: color 0.2s ease;
+}
+
+.featured-link h1 span:hover {
+  color: #d1a261;
+}
+
+
+/* ==========================================================================
+   Introduction and icons
+   ========================================================================== */
+
+.intro {
+  max-width: 68ch;
+  margin: 0 auto 0;
+  text-align: center;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 16px 0 48px;
+}
+
+.icons img{
+  max-width: 40px;
+}
+
+.icons svg{
+  max-width: 40px;
+}
+
+.icons a,
+footer a {
+  display: inline-flex;
+  padding: 6px;
+}
+
+/* ==========================================================================
+   Project list
+   ========================================================================== */
+
+.project {
+  --overlay-color: rgb(58 84 136 / 0.5);   /* 50% opacity blue ish */
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 30px;
+  margin-bottom: 20px;
+  background: var(--primary-color);
+}
+
+.media {
+  position: relative;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  align-self: stretch;                /* grows to the row height if the text is taller */
+  overflow: hidden;
+}
+
+.media:hover {
+  text-decoration: none;              /* cancels the global a:hover underline */
+}
+
+.media img,
+.media video {
+  display: block; 
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain; 
+  transform: scale(var(--crop-zoom, 1));
+  transform-origin: var(--crop-origin, center);
+}
+
+
+.media-cta {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--overlay-color);
+  color: #fff;
+  font: 600 1.1rem/1 Tahoma, sans-serif;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.media:hover .media-cta,
+.media:focus-visible .media-cta {
+  opacity: 1;
+}
+
+
+.project .journal {
+  color: #e2dace;
+  text-decoration: none; 
+  line-height: 1.0;
+}
+
+
+.project div {
+  padding: 18px 40px 18px 0;
+}
+
+.project h2 {
+  margin: 0 0 6px;
+  font: 600 1.25rem/1.35 Tahoma, sans-serif;
+}
+
+.project h2 a {
+  color: #ffffff;
+}
+
+/* just in case adding links to titles */
+.project h2 a:hover {
+  text-decoration: none;
+}
+
+.project p {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+}
+
+.project .author {
+  margin: 10px 0;
+  color: #ffffff;
+}
+
+.project .desc {
+  margin: 10px 0;
+  color: #ffffffe0;
+  text-align: justify;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+
+footer .logo {
+  --logo-w: 65px;
+  padding: 0;
+  margin: 6px;          /* replaces the 6px padding from "footer a", which would show the shifted original */
+  overflow: hidden;     /* hides the shifted original */
+}
+
+footer .logo img {
+  width: var(--logo-w);
+  height: 75px;
+  background: none;
+  transform: translateX(calc(-1 * var(--logo-w)));
+  filter: drop-shadow(var(--logo-w) 0 0 var(--secondary-color));
+}
+
+/* Three columns: GitHub | logo + credit | email */
+footer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 48px;
+  padding: 28px 20px;
+  background: var(--tertiary-color);
+  color: var(--secondary-color);
+}
+
+footer small {
+  color: rgba(255, 255, 255, 0.548);
+}
+
+footer .footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+footer .credit {
+  font-size: 0.8rem;
+  opacity: 0.75;
+  text-align: center;
+}
+
+footer .footer-link {
+  align-items: center;
+  gap: 6px;
+  color: inherit;
+  text-decoration: none;
+  opacity: 0.9;
+}
+
+footer .footer-link:hover,
+footer .footer-link:focus-visible {
+  opacity: 1;
+  text-decoration: underline white;
+}
+
+footer .footer-link small {
+  font-size: 0.8rem;
+}
+
+/* Narrow screens: stack, brand first */
+@media (max-width: 520px) {
+  footer {
+    grid-template-columns: 1fr;
+    justify-items: center;
+  }
+  footer .footer-brand { order: -1; }
+  footer .footer-left,
+  footer .footer-right { justify-self: center; }
+}
+
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+@media (max-width: 840px) {
+  .logo-container {
+    width: 14%;
+  }
+
+  .title {
+    font-size: 2.5vw;
+  }
+
+  #titleheading {
+    font-size: 6.5vw;
+  }
+
+  .featured img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .featured h1 {
+    font-size: 1.4rem;
+  }
+
+  main {
+    padding-bottom: 0px;
+  }
+
+  .project {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-bottom: 30px;
+  }
+
+  .project img {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+  }
+
+  .project video {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 4 / 3;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .project div {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 520px) {
+  footer {
+    flex-direction: column;
+    gap: 10px;
+  }
+  footer .footer-brand { order: -1; }
+}
